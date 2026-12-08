@@ -1,11 +1,18 @@
 {
-  "updatedAt": "2026-12-08T03:59:18.677882+00:00",
+  "updatedAt": "2026-12-08T15:22:33.585011+00:00",
   "sourceStatus": {
     "successful": 5,
     "failed": 1
   },
   "disclaimer": "Public RSS / Google News only, not direct X posts. Delays vary. Rankings are keyword-based, not AI.",
   "items": [
+    {
+      "title": "Binance Alpha Trading Competition: Trade Billions Network (BILL) and Share $200K Worth of Rewards (2026-12-08) - Binance",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObmI0RUNZVDQwemNzLWc3S012SS1UZ1hrYnp1aFBmc0NQOGRSeDUydHczTERJdHNTTEc5bkZseVhZN1Z4RzZmUGM4MFpUdkVVN1JrMF94RjBmUmpKbHgxZnBXS2lXOEFVNzg0VkNnd0xiTmJlV2FCT09ORUItbXpCZmIzOTlaaUU?oc=5",
+      "source": "Google News - Binance",
+      "published": "2026-12-08T11:25:28+00:00",
+      "score": 5
+    },
     {
       "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
       "link": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
@@ -40,13 +47,6 @@
       "source": "Google News - Pump.fun",
       "published": "2026-12-05T09:48:40+00:00",
       "score": 6
-    },
-    {
-      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-      "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published": "2026-12-05T07:46:00+00:00",
-      "score": 3
     },
     {
       "title": "Dogecoin or Shiba Inu: Which Meme Coin Faces the Tougher Road Back to Its All-Time High? - 24/7 Wall St.",
@@ -84,39 +84,11 @@
       "score": 3
     },
     {
-      "title": "Binance Alpha Trading Competition: Trade Stable (STABLE) and Share $200K Worth of Rewards (2026-12-04) - Binance",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLTVVLWRsQVlzZXNPVzRVUXhPTDF0c2xuZnpQZFk5cEFpLUgyY1I1TnlqNEZrQ09Nazhia0tlbHd6alZDRklueWh1MWVxZnZLUU1JSGdmMnc2ckdob0FWX1JTdjZJOU5SVE1BcERKQmstQUFDSklweHJ0V2tFUnNENXRIRG9wQTZ4bDg3by1Ldzk?oc=5",
-      "source": "Google News - Binance",
-      "published": "2026-12-04T11:13:02+00:00",
-      "score": 5
-    },
-    {
-      "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
-      "link": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
-      "source": "Decrypt",
-      "published": "2026-12-04T10:36:15+00:00",
-      "score": 3
-    },
-    {
       "title": "Pump.fun Price Prediction to 2030: Price Forecast - CoinDCX",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1SUZhQmV4RDhQckpjcEhaakJ5YkxxUWdidl9ndTJseTM1RFFDcUUxY2phOUlfLVNDeXh1a3hiTHNXYS1xX3FFVnB2UW9qdm94cmoycEFaU28xQmw3TUMtd3k3dFV0YWctOEhtd1BEcVBCNGM5ekZ3?oc=5",
       "source": "Google News - Pump.fun",
       "published": "2026-12-04T07:26:14+00:00",
       "score": 5
-    },
-    {
-      "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
-      "link": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
-      "source": "Decrypt",
-      "published": "2026-12-03T19:38:02+00:00",
-      "score": 3
-    },
-    {
-      "title": "Solana Meme Coin Creator Made $2 Million. Buyers Paid the Price - BeInCrypto",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVTdqcDY3SFR0UWxyTXlJM2U1cm1kNXlLVWJrOUJfUHoya1YxVDJmZ21zYXRaM284NUtETWxJRjNnQS11QV83SlpiUnJHY29YemtZaEs4QTNkTWhDYmUxS0U3cFhiN0dtRHpqdWNFenBseHEwOGlwbVNLYlZhSUJQVVdWNA?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-12-03T18:00:15+00:00",
-      "score": 6
     },
     {
       "title": "Bitcoin acts like a low-cap memecoin: 15% crash to $50,820, 8% rebound to $54,900, and why $42k–$48k still looms - FXStreet",
@@ -161,6 +133,20 @@
       "score": 7
     },
     {
+      "title": "Solana Meme Coin Creator Made $2 Million. Buyers Paid the Price - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTFhDQlRYTk41c1oxb3hPMVJNZXk3NTFLT2NJOFJFVEp6NVZCZDNSRVlyZm8wOFpNTXVIcTVtUmZsRTN4RVFCbWRQTF9uRFNnaDA4dURCWWJRb1o5cUo0UXEzRkt6ZzhKc2tZM0o5RkxjNXNDN3RYdWtPbE9YNEY3TXBUd1F1bjZSTENrMm5RRGE1amtjME83NGhn?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2026-12-01T12:34:10+00:00",
+      "score": 6
+    },
+    {
+      "title": "Pump.fun (PUMP) Surges 3.2% on New Perps Features and Fee Model - CoinMarketCap",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBNnpaLW95eDRjWE4wSGk5bG5HaS1WLUFrekh2NDVURlNSeXdHdWJjWi1vWW1sZURkbGlDNEFtdm5KR3FUYUNxdWczNDZZY0cwOElTX1RPWmcyUGdNLWpKN2w1RjdIR1FjMGp3cm1TdC0?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2026-11-30T22:04:33+00:00",
+      "score": 5
+    },
+    {
       "title": "Binance Alpha News: Market Bleeds, but Alpha Holds Its Ground - CoinMarketCap",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWVdZakZUR2hia0hESF9HNzVfTUtmLWx2a0t3RHplSGdSdC1UWFlCVzhaQUNnNHVVMEhUX0xfZFBFLUhkUWhtMGlXY25ydTV1dExQNi1nY0RsRUg1Wk56c1llQU4wdTZZeEYzeF9uTnl6bzBsQmU4MDd0RXJGa2c4bmppanBMbmVXQVhUR0VjbDJCY1V6NHpQUWdaQ3MteGwxMnlB?oc=5",
       "source": "Google News - Binance",
@@ -182,8 +168,8 @@
       "score": 5
     },
     {
-      "title": "Trump-backed World Liberty blames Binance after crypto coin loses half its value - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQWVaaG5uY1JLRGZXZG9TX2FLMU4tcENoMG1Ga1NhRkxvZjRQTEdHM2tDZnRRVFc0M20wUUpRT3o3UjFWR2ttU0xxOVhKb19INWl1ZUMtSkZydkZlT3Y5dUlwNzV0R2l3OHFnTUtzR0J1bWZuRzFYOFZjYnZSN0JqNkk3NHdTWGtSSjhBZWthZ0l3WE1acDNXS3lWT3B3NXVIVWV4SXhINkJSTjZoZUlaUnBMV3RDSVU2QXd6RWw2al9sTWJ5elh5c196SWpCeGRuWDZ2VUMzU0VyMjA?oc=5",
+      "title": "Trump-backed World Liberty blames Binance after crypto coin loses half its value (DJT:NASDAQ) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQmVSVk52N2NaTW1heTB0RXlYTjZGZG9QQ1VRS3g5TE5jaGpjTzgzbFpqdFM5R1lZblVHcGQtemVIVlVPd1Noc0NKcldKVzdjaTZDVEFXc2wtbjd5ejZxRm5tMVpweExVT1FiNzlvOGJTY0I3MnhObWl1YkFUM2c1NzJCMlJpXzFpRzI5WmRnR0lQMVFpbHdfUHdhRGJFdzA5dGg2YkZDYzVqaWUyWnRQejJ6ZmYwRUFzMGc?oc=5",
       "source": "Google News - Binance",
       "published": "2026-11-29T15:01:39+00:00",
       "score": 3
@@ -217,6 +203,13 @@
       "score": 4
     },
     {
+      "title": "Trump’s Meme-Coin Mania Fails to Deliver for a Third Time - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVkZCTFNsNXhYZmdESXJvN3BibnprbEIxS29BZ1NCaWdBdEJvRG1OT2dTN0xVWHJYS0pOemtkbHdQVHpFWVhZYlBKejdvWjFLalZDWWhaazNZSWFlOVBZRnJMM0U1TFBtcGhyZ1JLZUU0QWZHWjBGZGN5LWQzNUhXUkhJUEZobGNNX1gtMVRGbkV2OHh5REFR?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2026-11-25T08:00:00+00:00",
+      "score": 3
+    },
+    {
       "title": "Binance Alpha News: RaveDAO Tops the Week, Two Alpha Boxes Drop, and SOON Runs a $150K Race - CoinMarketCap",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbkhNMG9xTjN4Yktid3ItaFVhYVk3RktFcFJ4SEYtZGN5TW1OaVBZeTVoSW4tbU0xWlJIUGNxczFjRk1pRHFDSTY1d2wzMDI5Y0J6bVFzSlo2V0pKaEpMWnNyeHkwZEZYVUluNUp2UEZEUVNlX3RkOVFaanVybWRaVEFwVEV5dEZTdVVMRWxFU0dIMFFQOHlFNnNoTW5TSFNtcWFvc09vQnNhWHFleklXT09TenItRS1Kc2V4V01YWXB1dnpxS1lIeE9aWVVkM2Fr?oc=5",
       "source": "Google News - Binance",
@@ -228,6 +221,13 @@
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ2h6RnZBSTRSTUpObUROQnkwc2N3RHVUb2hiU0F2X3dtUHFqLWlmTnk2SEt6X0xzRHpRb19JVkpZcURpRTNhcEFObGRpa1pBTXVvUm9LU213RWVpQ2hGSVhxeW9PTmpVbkp0dlN4X2tmT2Ffd09XNEJrUzYzTHcyR3hIeW9pTmkyaDZnWnRiRlpYeXdTTnVDZE5pSWt0MkR3NzJqMmFxcUpDeU81RWNEemhSUHg5SU1qOXhHQWR2Yi0xTGFtM2dCN05QLWViQQ?oc=5",
       "source": "Google News - Binance",
       "published": "2026-11-24T23:14:51+00:00",
+      "score": 5
+    },
+    {
+      "title": "Pump.fun to End External Wallet Login on Nov. 30 - The Defiant",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWXZfX042UmdBVy1JRENROU1NQ0UxdzVlWWtDR283OE9aZGdGM3o0ZmhyZHJFRHdFb0tHcHZCSXN6dmx2djk1aFJJNERPNVFwUnBhNnhYN0sxZTNHZjhiMGY5bEJEUlpKTml2X2UzRHQ3TGlVTzBnRGRnaVBaZC1UU2JkWDd2VFJNQnJZ?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2026-11-24T15:05:50+00:00",
       "score": 5
     },
     {
@@ -245,13 +245,6 @@
       "score": 7
     },
     {
-      "title": "Trump’s Memecoin Gala Returns With Demand Down and Scrutiny Up - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMGM2ckhMOENSc1poZlBPM2p5OUZaN2RhSFplTG1FV2pteDUwdnBSNkVWLVpGcE1uY3Z0bWw3S0VRS3hvc2UwUWpiNkl3Vlk0N3I1NVpUMHJmNHdHaDlkbUplT3pVRGlxeVdRWm9vVjlxdnQ4X0djanpFMUdmeEtwSWhIWm12d0xaX0Nkb29QcEZCWmlMODlTNFRlblVub2pMaXc0Sk9XazBlS21jaUxmcDA3Zw?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-11-23T08:00:00+00:00",
-      "score": 7
-    },
-    {
       "title": "Trump Says U.S. Must Beat China In Crypto At Meme Coin Dinner As His Token Hovers Near Record Low - Forbes",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUmlkMTI2ckIxRFJKcTV4RzFrQUcyTkFoakJMVk9lNWNPbVdyeHBrV1MzaUUzR0lIVGhBOFo0RUVGVVVnOF81dU9VdFozTU1tbkI4WkkxdU5nenRiU01OLWR2SVQtckk2ZHVZRXl6VEFZMklYeDd1Z0xaMXhzVHh5WmlaeHlnRFV1QzVCanAwXzRPWXhPUGtRU3d1Tmhyc1VvQzlDWXhyYWZfWTU3M1ZuRTRJMHpGLUZJVEdQRE5QVktFaU13OE1v?oc=5",
       "source": "Google News - Pump.fun",
@@ -261,6 +254,20 @@
     {
       "title": "Trump Memecoin Dinner Draws Fewer Traders as Token Falls 99% From Peak - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVU9zVFlhWUpFdEJBaVp6X3JWUm01Zm5BRjdsLUdjdGRLamZQX3kycDNGWUozbi1DUklxaE5VOHI1SXNiVUNpT1YwSEpqWTZxd294c05LVjViVGs0SXF3R0hBV2tBZ3p3M1hQTmpFYnE4cFQ4Y3RkQ214V1lhNkpkQ0lfUGRqYlU5N2pKai15Z05LYk1STGFWejJDb1J0ZlU?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2026-11-23T08:00:00+00:00",
+      "score": 7
+    },
+    {
+      "title": "Trump Hosts Third $TRUMP Gala as Memecoin Trades Near Lows - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYjBidHMtcGw2bm9uMGU1UDVXUnhoUlFqb0tNWncxcUJJUXNDTS1oVTdmMXdZZnFpZkRRcHp6aV93X1RKc2s4aGc4ckptS1psd3hyeGt6Z0lMNVluOXd6SGZreEphcUQzaUZMN2dyLWxseFFYdnVkckNQRng4aDNadHVLMmNPR2wyM0JfWktRaEl0Sm5VR3VyMQ?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2026-11-23T08:00:00+00:00",
+      "score": 7
+    },
+    {
+      "title": "Trump hosts crypto gala as his meme coin falls below $1 - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YVmxyWXZjRzQybjNMSzJYdlBydllNeEVzektWX3FiUTdmaXFWc0QtRlJmVjNzaWV1cjAtc0JWSTl4NTdfb0F6NGdqbExLRVc3MXF1Ty0yVU1aUGI3RV9mQno5RUdVME5D0gFuQVVfeXFMT2xKV0tQMHpNUThZOGUyYVpieHhBQ2JNdnU3aVdSeGtxWkJhVlEtWTgxeHkySk1yUkVCZnBFVnBBU1dWMUtSOUJaQXFjb1RBbmEydDN6NWthd0QwYThvcmx4dXdvZjdjOG9MM0JEelE?oc=5",
       "source": "Google News - Pump.fun",
       "published": "2026-11-23T08:00:00+00:00",
       "score": 7
@@ -287,6 +294,13 @@
       "score": 7
     },
     {
+      "title": "Trump’s Memecoin Gala Returns With Demand Down and Scrutiny Up - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMGM2ckhMOENSc1poZlBPM2p5OUZaN2RhSFplTG1FV2pteDUwdnBSNkVWLVpGcE1uY3Z0bWw3S0VRS3hvc2UwUWpiNkl3Vlk0N3I1NVpUMHJmNHdHaDlkbUplT3pVRGlxeVdRWm9vVjlxdnQ4X0djanpFMUdmeEtwSWhIWm12d0xaX0Nkb29QcEZCWmlMODlTNFRlblVub2pMaXc0Sk9XazBlS21jaUxmcDA3Zw?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2026-11-22T08:00:00+00:00",
+      "score": 7
+    },
+    {
       "title": "Trump hosts gala for meme coin investors as his token plunges to record lows - Reuters",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjJxV2tNOWN0U2lzczlZWVgtQ0xIblpuY05HTUlTOEhsU1lXVTNUN2dfbFFhUUNFaVZveEdVTTBvLUl3cC1oaXRSZHNyZEpfNFhEb3R4SU1fRHVZbnFPNUhZaklEUmtmQ0xvVnlJbkRmcmVJLUdLM0RjUlZ5R3k5Z29uUWpPeHUwVFhWcko3YWE0VFdJWXhSN1dTMmZQVU9RdDNrSDdOMA?oc=5",
       "source": "Google News - Pump.fun",
@@ -308,11 +322,11 @@
       "score": 7
     },
     {
-      "title": "Errol Musk Aims To Raise $200 Million Through New Meme Coin \"Musk It\" - CoinMarketCap",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZUF6MU1HS3VIRDMyWDZNS1dwazRydmMwaU1nc1RIRy0wZHBBRG5yZmtIZlBkelV5SUNpNm1NTktlWUZfaGRWZGd6a3QyZkI0OE14VUtMRjdUaW10UC11aHBibG1HLUk3M2VtV0tCWDJMaWQ4WmFmS3hBNDZ0WGZScFMyYW1NckFuZER2b3V6WXNzUEtzWlNBLXp2Z1VfRjlkN2piVFNDMXhVWTZaNWJyOUMtdEI?oc=5",
-      "source": "Google News - Celebrity memes",
-      "published": "2026-11-22T02:19:10+00:00",
-      "score": 4
+      "title": "Trump hosts private dinner for largest owners of his meme coin - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUXVidE4wWjBSODFQSG5weXZmek5Nb3c2YnNHZEUzb21yMjhNZkhKeFJqeDBHVzNJd2VFTDJnNHJZZndYeFhnRXo1dGYwRHBlZlBCUmg5a1Buc0kzQnVlVEQwVk1rS3hIOHZKZ0dFTG84VXBIV29qQ0hBSFpOWTl5MWRxQ0pKdk9qbnFDbzdLaXkyMV9FTi1SYmJzZnkwcndpZ2dFeGJ3WXA2d9IBrwFBVV95cUxOY0NnVnZEaGVETUk3NEJPT0NSU0w2bUpseXF0ZVpwR1NDYW5BZ2NYN19YLWxPdkt3U190VTBMR3VOSWJNSXFVQkhjRjBpMm1iUEc2ZkxwWWJrb0puMzhxVV9OZlpHZUR0bjlyNGJmRVI3bFI5U2tGTkdpNk9oSnBlSC1sZ19LY2Y4d0h6WDJueTVBVzh5VFZrWHZYcTlzNWlFN0hVZFJldkI4NmVlSjFF?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2026-11-22T08:00:00+00:00",
+      "score": 7
     },
     {
       "title": "Trump Memecoin Hits 2026 Low As Price Slumps Ahead Of President’s VIP Dinner - Yahoo Finance",
@@ -329,8 +343,8 @@
       "score": 8
     },
     {
-      "title": "Trump to host memecoin dinner as Democrats take aim at ‘conflicts of interest’ - Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUEloZm1RbGNWU2RLRmVVblJhM1B3MXdENGkwWk9Wb3BuUlZwWjZVd3R5bUhHRFROam5FUDJqUVdXWTFoenV5bENPS3l1N1pnOGZQUFBCMlV4cE8tUHpLWXd5WUx1NnFybWVvWFRNd19KZ0g4N3lfYkIzcFZ0UlZKOFZGR2Y?oc=5",
+      "title": "Trump to hold dinner for memecoin holders as price tanks - MS NOW",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNjBRdHBsOTItalZPSEpEUk5TUjBIRk1IQk80XzZmSFJjRGZJekxpR3gyRF8xNjdvR0ZMamFUaFVGaHQ2eHZqTnZiV1dybkJTNnpMMEZheUNuR3RFRF9yT0FJYkdSeUY2S3lRbkY2dk1MWmZEbEhPVTVVMGlvZUdFQXFWVGVJUmxBNWNqU1pzczlVTEd0Vm5Hclk1ckc4UkNiUlk5RDZMNA?oc=5",
       "source": "Google News - Pump.fun",
       "published": "2026-11-19T08:00:00+00:00",
       "score": 7
@@ -341,6 +355,13 @@
       "source": "Google News - Pump.fun",
       "published": "2026-11-18T08:00:00+00:00",
       "score": 7
+    },
+    {
+      "title": "Solana's Trump memecoin launch tested infrastructure ahead of institutional push, Lily Liu says - The Block",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORG90OTdjV1A5c2x3RVFFTTFOMGhlY0NJT1hBZFQzMTJYamRWSk9USm9jbmhvVVJ3QlpRWEhjaVhOVHloaUg0UlFNTnF2ZTdZVEpLb2hucVZ0SEJDMDNxSVBMRkVjeEViVEtnMUZ5OWlJMW93QjZ5Q2hqMk93REJaVkRiS1J0SDE2Q01VdnhIVkFPX2xBZTdiVi1sbUNXcUZ1YmxIc0NNcGVHWDJObDRHWEE4MmZ4a2dBQnhnY3l1c19ZWXpNRmVEcm5yMzhfYTd3QWFhdUhzWHY?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2026-11-17T08:00:00+00:00",
+      "score": 10
     },
     {
       "title": "Trump’s latest memecoin dinner poised to be a flop as just 130 wallets compete for 185 spots - Fortune",
@@ -355,6 +376,13 @@
       "source": "Google News - Pump.fun",
       "published": "2026-11-16T08:00:00+00:00",
       "score": 7
+    },
+    {
+      "title": "What Happened to the Memecoin Hype, Is It Dead? DOGE, SHIB, PEPE - Coinpedia",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMlM0TE1aaFZ4RE9jSVA1ZFhDNlROOXJwR3BCUHJhYktNeWExQXZCWDhGQmpDRGdMMzQ3OGt4eGNrNEhnU3dwcEEwbjR4aFNoRXhyY1BuSHlsQUVnejZtQUU2SVQ2d1NLekplajY5OWtWNFpBcmc0bWxmSzFFTmppT0tNTnZsdkw1MkV5UGxHRkhnZ9IBlwFBVV95cUxPQktVR05fRTBXb0VJcmNFODJ2TFp4VjY5VmdDaTJBSVdpVkdUSmx4U3dOakdTVWQyMGhUMEZMVDNFV3RYUWVlMDBQeWhlR1N2VWxKbnpyWl9seGtKVEQ0QklhRWhyYzBXYU1NRU9rdS1UcGlIZ1pucGM3LXdxM3RTU200bmlUY2FqcnBRTGFpTFFNTXdtX29F?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2026-11-14T08:00:00+00:00",
+      "score": 5
     },
     {
       "title": "Account claiming ties to Elon Musk's son launches Solana memecoin, hits $13M cap before crashing 86% - Crypto Briefing",
@@ -406,15 +434,15 @@
       "score": 7
     },
     {
-      "title": "North Korean hackers are creating memecoins to wash loot from $6.3 billion Binance hack - CoinDesk",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdzFqU09YcXRHbzRGRkEyRElEenZKeFJNRW5wcjZVZjFwSllNdy1tSC1xV2lRa19rbFNQSC11V0VGVkdKNGdTdU14YTRNLW1jN1N5MUszU0tHUlhiYzR5c3B6dXlzd1lYQTAxV1NwRXg3QWoxd0V1T1RJZmd1ZFotUlJwYm1OaklLckZlS1YtRnlkNG8wWmFycU5OTFNjZk5SNDlUMWpaWVhiMWtiMlNVMUhIbFYzRVN5THhJekRVSVc4alRCR3VMdk1QOEYxTEE?oc=5",
+      "title": "Binance Hackers Made Memecoins to Launder Stolen Crypto - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ255QTZlQ3VrTm1FdU1SZ19TZDNVYVB5WVlPWC1tU1k5d0xFdDRrVzUydWQ2YkszdGdxV2txcGVOM09tXzVRRVpSb1JldUstQWN5OWlVNnRlSVQ2ZW5zVS1ENUcxck1hVEg5YkJNNXpnMzJvenNSOWc1TUlzVC00LV9ESWRFd2lNd2xYekt4R0h5ZUlXcVRNT0dTWC1WZWw5VS1TMC1GM3ZIQQ?oc=5",
       "source": "Google News - Celebrity memes",
       "published": "2026-11-09T08:00:00+00:00",
       "score": 4
     },
     {
-      "title": "Binance Hackers Made Memecoins to Launder Stolen Crypto - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ255QTZlQ3VrTm1FdU1SZ19TZDNVYVB5WVlPWC1tU1k5d0xFdDRrVzUydWQ2YkszdGdxV2txcGVOM09tXzVRRVpSb1JldUstQWN5OWlVNnRlSVQ2ZW5zVS1ENUcxck1hVEg5YkJNNXpnMzJvenNSOWc1TUlzVC00LV9ESWRFd2lNd2xYekt4R0h5ZUlXcVRNT0dTWC1WZWw5VS1TMC1GM3ZIQQ?oc=5",
+      "title": "North Korean hackers are creating memecoins to wash loot from $6.3 billion Binance hack - CoinDesk",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdzFqU09YcXRHbzRGRkEyRElEenZKeFJNRW5wcjZVZjFwSllNdy1tSC1xV2lRa19rbFNQSC11V0VGVkdKNGdTdU14YTRNLW1jN1N5MUszU0tHUlhiYzR5c3B6dXlzd1lYQTAxV1NwRXg3QWoxd0V1T1RJZmd1ZFotUlJwYm1OaklLckZlS1YtRnlkNG8wWmFycU5OTFNjZk5SNDlUMWpaWVhiMWtiMlNVMUhIbFYzRVN5THhJekRVSVc4alRCR3VMdk1QOEYxTEE?oc=5",
       "source": "Google News - Celebrity memes",
       "published": "2026-11-09T08:00:00+00:00",
       "score": 4
@@ -434,25 +462,11 @@
       "score": 6
     },
     {
-      "title": "Memecoin | Social Engagement & Metrics | Blockworks Intel - Blockworks",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVM1BweW5jT1ZLU016WTNOTDVnUjFZb0dlSjZlZGFaeDBSV3hwdGRjY2ZPVUFJdXdEZ0VvZ3ZkVXMzdTJVTUhxRUE1ZFoxdXc2MV9GbFVYdzlDNHdXRy1jU0wzakFJck04T2c?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-11-01T10:22:02+00:00",
-      "score": 4
-    },
-    {
-      "title": "Kimchi Puts Pump.fun Back in His Bio and His Token Jumps 150%: Is the Partnership Back On? - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdFR6Ukx0clBMMGtjRm16TENuelRMVmRMSzhra2lMc0xSVmpQUXNTTXlpTWEyX193aU5SM21peElMcWJfTUMwU0stZi1TN0FGbUdtOWZwZ2FxbEdRQ2h6NHI1S2s5bGhkOXkxMEtVYnBNVF9JMEcybzduelRfanN2eVlDcW5yd3lGbGMtdlNEbnFBajVO?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-10-26T07:00:00+00:00",
-      "score": 8
-    },
-    {
-      "title": "Top Memecoin (MEME) Exchanges & Markets | Blockworks Intel - Blockworks",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VVEs0c1Y2MVJ5NWx4dzR3OEhHR0JGVkhjRFB5cUs2a1hhWjlUWG9qOUg4dUJOUDRNUWY3RXo5SEhXQW40dmo4ZXdiaFg4ZEpLR2hOYUdVLUFaNTgtYW1oYldB?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-10-13T11:53:28+00:00",
-      "score": 4
+      "title": "Binance New Listing: AXIS Debuts on Binance Alpha and Upbit as Pepeto Presale Tops $11.2M - TechBullion",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLVRfSjZUUVRVSV9PVkdLdmlKV3VCcXdXZkJGSXp6SVc5Z0sxa2EydXJrNTJhaEx6S05PWEtjZnpiaUc5TFYzQ2lfOXlLODQtVG1GVFhjV180X1ZPclBlOV91UkZrcWxscDVFczZRb0pSTXVCVnZOVWY0bDhMUHFyOGZZeF9OMllfbmN3MEdzOW44cm1OUEtvWExYSnZGdEJxX002STByc3pJamFzTkNzUmRR?oc=5",
+      "source": "Google News - Binance",
+      "published": "2026-10-24T07:00:00+00:00",
+      "score": 7
     },
     {
       "title": "Elon Musk Grok AI Predicts GTA 6 Leaker’s Meme Coin CYBERLEEK to Hit $2 - 99Bitcoins",
@@ -476,6 +490,13 @@
       "score": 5
     },
     {
+      "title": "Binance Alpha Trading Competition: Trade Stable (STABLE) and Share $200K Worth of Rewards (2026-10-09) - Binance",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY1dUTFQtbXRteUladmZFaHBScHdFQXZ2N185OXc2cl8wREgxUFRicTFnUk1XSHplZGsxUzJUajU4OFZpbklNcklvdEdzMWlNM0JVU0kxWER0QmZrWHZpX0NJcmtBZTdKQkUzLVVUcmY3NWxvNzJNX21KU0xwU1lVN3RIbjVBcEhkcERZMFVwSy0?oc=5",
+      "source": "Google News - Binance",
+      "published": "2026-10-09T07:00:00+00:00",
+      "score": 5
+    },
+    {
       "title": "Solana Meme Coin Super Inu Jumps, Tops $45 Million Market Cap on Musk’s ‘SI’ Remark - bloomingbit",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lVFNiSlN3eDd5N1RUblpWUnZjT2JneFlqRkF3S2VXa0lfRkg4emFwb0twRjZ3R2IzRWNVX1ZpVkxYMWFNVGdUUV9sOElwR1pSbVZ5NQ?oc=5",
       "source": "Google News - Celebrity memes",
@@ -483,46 +504,11 @@
       "score": 6
     },
     {
-      "title": "Trump Memecoin Dinner Returns as Democrats Threaten Scrutiny - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMkpSOHA3UXhLTVdJeGNvN0dHRXRWLThoYjV3NjZGNC1JYTJsQmNTRFZFbm53T3ZvSlYwWDZZeVZTV1dXcXo0aFUzMFk0TlU1RGhtdnBWX3pGd1phbTI3b1RaT2NsS191b2daNXhRZGR6bkJWZXZvRkVaU3hIVkU2d3RiWHNOZHVHV1JFd0oyeG5aWE94QTh0aDlhQjAyc3RzeEVqem1VcFMyNkw5OXpjbg?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-10-01T07:00:00+00:00",
-      "score": 7
-    },
-    {
-      "title": "Trump meme coin plans another gala amid self-enrichment backlash - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWnZZM003d3FNOUpYRXJRSXVLdl9SNnRJZzNOeGJpVVl6WjhBMTQ2R0hxeEcyTGhCOHlKRXdhV29yVXFoT1dzWElUT0djVFl3bjdhTVd4ZndPQjZCM0FBWThCM3BuNEsxSndKZ1NiVmtwM1Z3aWU0dkg4RHBCYlRmZTlHcG4yblFpSjlEZzVYaTdfaV9uRkdnX1B4RHFPYVVQZEM2QVlZS2hha2oySkhhbjNCX2V2Zw?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-10-01T07:00:00+00:00",
-      "score": 7
-    },
-    {
-      "title": "pump.fun | Trading Activity Analytics | Blockworks Intel - Blockworks",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNckVsRFFkTGVITGpKUFNBQmhIeE9TeEE3a1diczlBQ01ibExpYlNyajQzMm5pRURrZjByUTlHNGF3SjJYNWswRnFqbWhKWW5nU1FBanNvLWJxbjFYVF9CWklhMm1NVTN1ME94UnJuRGlCTnAxSVg4NndTRmdPZFFKelJySWg?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-09-29T21:13:07+00:00",
-      "score": 5
-    },
-    {
-      "title": "pump.fun | PUMP Buybacks Analytics | Blockworks Intel - Blockworks",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5GSWJGVUhQZjF5emlPMi10Vk0zTmVlUjMydDMxOVMyUmtsdktBU0VfSUt3UElveUtJYlhmMTRqR0k5aTFKQjB1X2JKT3dLeTZ0TzdXSFRwZ1N3Y2hfQzRla2VXVW41aUR0WGNPZWpQMlpkVng1X1kw?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-09-29T21:13:07+00:00",
-      "score": 5
-    },
-    {
       "title": "pump.fun Price, PUMP to USD, Research, News & Fundraising | Blockworks Intel - Blockworks",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NakZmUHhWX21ybkYtdGQ2NExWWnB3V0lHaW5yb1gxdE5QYjZ6ZlVqbnVnRlQteVZ5WUNNZDBvSDEtdHVDN2RMWUQ1bmU4OHRFWkhURUI2NA?oc=5",
       "source": "Google News - Pump.fun",
       "published": "2026-09-29T16:28:01+00:00",
       "score": 5
-    },
-    {
-      "title": "THE OPPOSITE OF TRUMP! Governor Newsom signs bills to crack down on corruption, including meme coins by public officials - California State Portal | CA.gov",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaE5rcm1vS0xxN2VIY19OQy1rdmlhbUsxNTNldnByN0RCT1NLelBBZDIzMWd2ekI4MWpVQ1NRWlBFX184STVQYkYzZm15dE5ydVZaaUdiSXMteG5kS0xaMGVaQlBLLU9QaGVkVzcxNWl4UjhySlpVRVE4VGRpaHEyWHpBMkxKU29BSFJ6Y3VPSkxJaUw4N25INkZEWXNsSDBaOWFyU3JtQWJnS1FFQkN6dkFRcWZwdU96c21KWFJnZEhiZFpOVGVLNU1jckNRVTJfVEMtaUc4Q2FVdmNZOWVtSkRhMlB4ZWlO?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-09-27T07:00:00+00:00",
-      "score": 7
     },
     {
       "title": "Hunter Biden’s LAPTOP Memecoin Crashes 99% Since Launch After Topping $50 Billion Market Cap — How It Compares With Official TRUMP Token in Debut Week - Yahoo Finance",
@@ -537,13 +523,6 @@
       "source": "Google News - Celebrity memes",
       "published": "2026-09-13T07:00:00+00:00",
       "score": 7
-    },
-    {
-      "title": "Pump.fun Launches Custom Pairs for Tokenized Stocks - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeS1IaTBmVmZXSEo3UHFFdjNJV2dwNi1YaHB1TkExQktXZTZoRzRrekRIYXlPVmMzR21XUUpVQzVfXzFUczU3cmJMOHdDcGhkSXl1NWVIcWM2aXdrdUNxMFUxdGhobFFhamRLREZCWk5MQklzQXM3RlpvUlQ2ZkV3T09MX19vTWtNRk81aE9faWw5b2tXTFBZbUN1cw?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-09-10T07:00:00+00:00",
-      "score": 6
     },
     {
       "title": "Binance Alpha 2.0 Adds Robinhood Chain Support, Lists CASHCAT, UP, AI and PONS - bloomingbit",
@@ -574,6 +553,13 @@
       "score": 4
     },
     {
+      "title": "Binance Adds AVA, GNS, SCR and TOWNS to Delisting Watch, Binance Alpha Drops 14 Tokens - PrimeXBT",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS1Z5Skh6UjV2TkhGaE5nQ3hqTE43ajBrMUlVUnpRT0ZuQ0c3T1pFTmdUV3haeFY3YWhrb0lvRk9uanVESGdlYk80UUpiTi1KNGFKWk8waVc0YUZxcGhUcW1uaHBVclVlZHUxS1VUc3E4ZXdERkJlVWVPZ2xkXzh5Qm02VlZrTEUwUUQydXJhUEgyZ0NVWnhXcFJPWWM5UlBvTVVneEktLVFjMVk?oc=5",
+      "source": "Google News - Binance",
+      "published": "2026-09-04T07:00:00+00:00",
+      "score": 7
+    },
+    {
       "title": "PONS Surges 5.61% on Binance Alpha Listing and Strong Fundamentals - CoinMarketCap",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jOVBwQWdxZmNURDNTdkFOYjRJNk1fanBoNENfS3J1VjlwV1VuVWlBQWt0Q1c4TjlLYUlEaGhUVWxFbHB6emtMV21Cb2ZaRGVESFhER2lxeE81emoxUkwtOFB5TlkwZ2ZNUE5ZTF9GQXQ?oc=5",
       "source": "Google News - Binance",
@@ -588,31 +574,10 @@
       "score": 5
     },
     {
-      "title": "Binance Alpha Trading Competition: Trade TermMax (TMX) and Share $200K Worth of Rewards (2026-09-01) - Binance",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkpkcG95ZElQWFd3aEc4YUhabVlUUXRpclc4RUlLZVVVSldYdldIM1g4aTRUdWl5ZUctN0lCb1JFTE4xNUNJZVFidjJXYllYRFEwMlB4RXY1ZzI2MGxpSHZXUTZqcTZZejhMX3VLX2d3QVZnS1FBcHA5ajBCOVdCbEFwbUZOaU95LXVlakM0S0U?oc=5",
-      "source": "Google News - Binance",
-      "published": "2026-09-01T07:00:00+00:00",
-      "score": 5
-    },
-    {
       "title": "ChainOpera AI: COAI starts trading on Binance Alpha - 21 Aug 2026 - TradingView",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeUl6amljQzJGdmJUSjNIa0laWUExc2M1TlFWQ0tPY2RZUVFad3E2ckNkYnlIak16ZkMyQjBOQzI5TV9uVWZRUXp4d1VLZVJQeThuMVF1ekd1cnVfeTljVzhiLVJRUWVYX2VDVFBta2ZXb3RFT3MwSExzOXBDQzYzaW5veE9pOXZDZVFxcnhkU1d6eFJoYW8tNUdUQmNER1BZd0RUZlRveGNEdkxScGJMeEFLU2d0amVvWVZxQjExMDljSVpP?oc=5",
       "source": "Google News - Binance",
       "published": "2026-08-21T07:00:00+00:00",
-      "score": 5
-    },
-    {
-      "title": "Binance Alpha Trading Competition: Trade ETHGas (GWEI) and Share $200K Worth of Rewards (2026-08-21) - Binance",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX21sZzJKMmxXeGloSWw1d3JKRWhnMGZIU1czRlgzNVdMTHVLZkJkMHNwbWtqNF9wWVJ6TVgyeGVIaGlzbUFqRDNYVUVybUQwRThia1pmTVhWd1ItM2FxakZxYUZCQWRoYUVQYWRST0JBLU1OazBtVEo1OGM4QXRwT0liTUxIakZZNGVYMzFDMXk?oc=5",
-      "source": "Google News - Binance",
-      "published": "2026-08-21T07:00:00+00:00",
-      "score": 5
-    },
-    {
-      "title": "Binance Alpha Trading Competition: Trade KGeN (KGEN) and Share $200K Worth of Rewards (2026-08-20) - Binance",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZG5WWXhFc1NLVEprY2k2ajMzNmVvNEN0cWEtd2gzdW9Md2d5YVltR2o1U1JweDNTTzQ5U3N4eW5MeE5fWFV3MnNtZXEyNWdCSmE2WEZ0MGlobzZuOUxXcVNJVENwZWMxVDN4ZDBLbHVZdjdqS05PQlIyeUZIUGVIX1pKQmlBWWdvdC1uT2Zfdkw?oc=5",
-      "source": "Google News - Binance",
-      "published": "2026-08-20T07:00:00+00:00",
       "score": 5
     },
     {
@@ -693,13 +658,6 @@
       "score": 7
     },
     {
-      "title": "Introducing Enhanced Binance Alpha 2.0 Limit Order Liquidity Providers Program - Binance",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMGJkdldmbV9DQU9JWXJLend5eHhtbUlkT1BOR0dsQzNlUTluWHpSekc4c2s4OHRWLS1kQUdQUkcwWmx6b3Y5VFlscnM3T1pucEttRERTbDRBNFBfSXFsNS1wNXRWRkJLZlVlWnJacVUydmxLc29YMWZpWE5ka01vSjJiNlJMRldSU3oyb2ViSWg?oc=5",
-      "source": "Google News - Binance",
-      "published": "2026-04-20T07:00:00+00:00",
-      "score": 5
-    },
-    {
       "title": "Crypto Trader Turns $2,500 Into $500K on Skyrocketing Ethereum Meme Coin - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSksyMW5KOEZJYXJhTXZyWmpNbEE1UkFkalpOZkktWUxoeFY4RGJLYURNQkdUUnhlaW5LZ1c1eXRmbnB1NTBjVkdqZXY5NkFKeU1BTTdmVWlSRzlVTzRFekhkOWp2QXdycEtzTnpIRlBWV2JDUWpGVjRjSFRvNWp2VUluelRjWWM0ZnR0OURtNVptOGI0?oc=5",
       "source": "Google News - Celebrity memes",
@@ -707,11 +665,11 @@
       "score": 4
     },
     {
-      "title": "Binance Alpha Guide: Low Fees, Fast Trades, Early Access Opportunities - Binance",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YMXo4RmQzV0FkRnpFUHpsQTVmWC1OREtQM1h1RnZ4b2NDbGo5Y2FwY3pqM08yQm1pbjZzMnRBRFlsVU55MWNCeDZ4QWpnczd3eWVQY3M5dmhFWUptT3VMX3dzbDY?oc=5",
-      "source": "Google News - Binance",
-      "published": "2026-04-15T07:00:00+00:00",
-      "score": 5
+      "title": "Why Is Asteroid Shiba Surging? Elon Musk Reply Sparks 400x Rally - Binance",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kTXlMXzJnZEdmc0txcGp3OGxOc1Q3NENBV2FfZHU0WmE4dmplZkRUY1hmS3p6dzJwSmJSaXJ0Uk16Yng4c3FkTTB1N2J4OHZ0cmZSakYtLVN1WWlDT0l6bE9yTG4?oc=5",
+      "source": "Google News - Celebrity memes",
+      "published": "2026-04-17T07:00:00+00:00",
+      "score": 3
     },
     {
       "title": "Binance Alpha News: RaveDAO Runs 375%, Unitas Prints 30x, and the Mystery Box Goes Tiered - Yahoo Finance",
@@ -728,17 +686,17 @@
       "score": 4
     },
     {
+      "title": "Analyst Says Dogecoin At $2 Is ‘Inevitable’ As Elon Musk Revives ‘Dogefather’ Meme - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVmY3d2NiekRoWjN5M09vT1NBYUh1Q201enFwdjFQbkhJLVNhOEdadkhDdk5nMUFSZUQ3WlJOalFHUHVZTUg2azFCOVFrRFVyeE1VQ294OWZfRmprd1gtbC1jTUVyR3M1Mk5JMkFieDZzQ0ROMlI1R3dqRkc5VzQ1Y0hxOElEbmtiUTduRjJncjVPdjBFVUpncVVSTTZfSEZSWlJhR1hELUFTRFZRbzA3OHktdzZaeXJDQkkxV2hUUlgyX3VXZmVoMVZPaEVpME5D?oc=5",
+      "source": "Google News - Celebrity memes",
+      "published": "2026-03-20T07:00:00+00:00",
+      "score": 4
+    },
+    {
       "title": "Musk posts about Dogecoin again, will the leading meme coin breakout? - Crypto News",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNUFWQWgxY2ppQ0ozSDNMVDZseTNkQkx6WFdQVnhjNHFPQlJtQzdmbmM2TF9SLWlzRkRSNzhJQ0Y0a0RoUFgzOWZOb0JTc0RsUjJiQWFFM0JNeW5BbXJiaW1qU3dOSnlIZWhIcjFZYlkxRnhlcElFaUxTWi1PSUNLU0JBWW11S043eUVpTF9sdndFZw?oc=5",
       "source": "Google News - Celebrity memes",
       "published": "2026-03-19T07:00:00+00:00",
-      "score": 5
-    },
-    {
-      "title": "Binance Alpha News: Alpha Stays Green as Crypto Takes a Hit - CoinMarketCap",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdFVQY3hJNzNuLXFhNlFpSDFodFNlTEwwSUlmTTUwQXM3R2hDYWZDX2JlWGlHb1hYQ0MxZ245RlJHR3JGZWFGcU5aRU1VNy1KNi10TTUyWlFJNlozamc3RXQ5enlDbUU0ZjREM2ZyeVRDdlBhVDJrdXlEV3lsbnU0cF93dkMtNVB6UlF3cFAxQ05RbEY4QzF1TVl0TUFaSllCaWc?oc=5",
-      "source": "Google News - Binance",
-      "published": "2026-03-06T18:08:33+00:00",
       "score": 5
     },
     {
@@ -770,25 +728,11 @@
       "score": 3
     },
     {
-      "title": "Donald and Melania Trump’s Terrible, Tacky, Seemingly Legal Memecoin Adventure - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMmdGZTFFdnh6YTVwcV9Vcng1TF9ONFpPSWowWGhyaVh4cXdqdkZaUTNUYXlSMVNlUXVKVFB6OW4xTlgyQ09LQmZNVVFMd1NYazB4T2I5b1luVVh3MXdLQlNNT3pOekc0aFFpRzFxU0traTBPcTFsTnR4LUdfdXh4WF9WUy1kVndjU09fRnlfX3B1N0tNcEkzZWI3SFBHc2dPWURzaDM3TVlpZ0didkZvdk9fRk5BTFVkbEVZ?oc=5",
-      "source": "Google News - Celebrity memes",
-      "published": "2025-12-14T08:00:00+00:00",
-      "score": 7
-    },
-    {
       "title": "Elon Musk's $1 trillion pay package sparks memecoin frenzy amid struggling economy: 'Pretty wild, sci-fi sort of scenarios' - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tUXQwUzhGMWUyb0JnYjZSR0JUei0tSnZzdGtoVWVzenR6bG9LNUNlaGR5VmJLcG1zNGhNY3BvdGRHQUo2WFdYZTRfMUNCQWowVl8yQXktbU5nWlJmeFhLQmltYkdna19KVzNOQUFFQVJnTmhGZlJRVzhWTQ?oc=5",
       "source": "Google News - Celebrity memes",
       "published": "2025-11-21T08:00:00+00:00",
       "score": 7
-    },
-    {
-      "title": "Not Just Dogecoin: Elon Musk Pumps Floki Meme Coin Price With AI Shiba Inu Video - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIOEhtQjQwcmEtazdIdWN3NWlBOEszX3lzaVg1Rlk2ZEhfTmhTV0ZkWVF5LUN3a3VzMTA5RDBUbVdJVGtnS3NsbWs5d3ZOX3RadWo5bXlna2t2REtySGY2dElhQkRHMmVCVndCb1ZfeTRhN05QZEV6ZGRJcExBdw?oc=5",
-      "source": "Google News - Celebrity memes",
-      "published": "2025-10-20T07:00:00+00:00",
-      "score": 8
     },
     {
       "title": "‘I have never seen such open corruption’: Trump’s crypto deals and loosening of rules shock observers - The Guardian",
@@ -844,6 +788,13 @@
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeEo2NjV4M1FiSWJHYWo1ZGY3bmJfbjFXT2FMb3BOUU1TbzhiNTFldDlBR0tUcE5FM1h1djk1UEduRDUyTkstUUZGbGJGV05DMW9IRU9QV01WcWVTUUs2UUg5a2hPSk8wemN5SlFGbzNxRnVxSWs0c28xQ3hhekdTN3Z3VEpuODNDelMzd1dRb3ZOTGs?oc=5",
       "source": "Google News - Celebrity memes",
       "published": "2025-01-30T08:00:00+00:00",
+      "score": 7
+    },
+    {
+      "title": "The $Trump memecoin is reaping billions – but like the man himself, it’s extremely volatile - The Conversation",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU3V6YjRpUnZXZGNiQURCeE02c1h0aTJaMzVHVjVZcjZ4aTcxcnJZNTB6WkJYdU9CcUozOGZDalRrWThtX1lJLVhtSk9udHZfLU1kSnFrMnlRTk1WMmdZRy1uXzlKNFlmNnJEUnVrM1ZoMXJ6X0JEZUFBZ2RobE5xR2xKWEVzMTdnU1VOQUcwOUpJUy12T0FjcXNrdzdmWkFBcldfUUJmTld1Q24zQjgwZ181eWpxREo1dmxXY2p3?oc=5",
+      "source": "Google News - Celebrity memes",
+      "published": "2025-01-20T08:00:00+00:00",
       "score": 7
     }
   ]

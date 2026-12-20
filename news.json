@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:27:28.335371+00:00",
+  "updatedAt": "2026-12-20T22:41:26.665847+00:00",
   "sourceStatus": {
     "successful": 5,
     "failed": 1
@@ -75,27 +75,6 @@
       "source": "Google News - Binance",
       "published": "2026-12-17T11:10:35+00:00",
       "score": 5
-    },
-    {
-      "title": "Sniped DMR launches test Pump.fun’s new anti-sniping fee - Cryptopolitan",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRXdIdjBSMU1nb0RMSURKeVlyaGhhM0FPdk5ZYWMtX24tUzVFVEE5RlVRazAxcGJQYmY4NE5BZW1mcmc1SmRma3U4Z1Y2LTNHZXZVaWF5RVd6OTU4V1d2QkF3MnZ3SGhRT1Vqa0FDZ3N0R2dDWl9vS09wcm9Xb3pOcnJlM1BWdlhnMDNsaURycw?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-12-17T04:40:58+00:00",
-      "score": 6
-    },
-    {
-      "title": "Two wallets bought DMR on Pump.fun ahead of others, cashing out about $30,000 - WEEX",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObFlaa2N0ek1lZVhJUUpzOHJyalJEY3p0RDVZdWlPbUVBS05KOVIwN2hjVWs0d0p4VWkyVjBwbllFX0pmM1g2Qm9QaWx2aEM4bTBzbEJqd0llNjA3YVNNTVoyNW5iTDRMWG9NSy05NmdxcmxLckNic0pYd254ODRncXp3Tm1jY0VsRExXZGNUcG9GUkxJVFp4ZFdkem9SbVNieXlTSWI3RDNhMnZiUVZ4Z21rZHphd3JCcXFvZFcyQlI1VFY3aVdnT1dvbw?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-12-17T04:40:52+00:00",
-      "score": 5
-    },
-    {
-      "title": "Bubblemaps Says Two Wallets Sniped Pump.fun’s DMR Launches - The Defiant",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbHlMYTE2SDV2OVd2alVWcnR4OExYMzh6WnIwNW8wRnRwRGlRZms3UWJXbHhVQ3JjNEZpd1FmcFNjOWJLSWNQdkhidEdIMWk5MGEwTmtrdUh6SlM2TlkxZ2c4OUZuRDRIV3JZR2M5Yk1abDJtdGpnNURCaVdtRDQzUHNJVU9KcTRmNHluR2pPbFQzMVB6Q19j?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-12-16T20:54:27+00:00",
-      "score": 6
     },
     {
       "title": "Dogecoin Price Prediction: Memecoin Winter Could Intensify as DOGE Hits 5-Year Low - FXEmpire",
@@ -189,15 +168,22 @@
       "score": 7
     },
     {
-      "title": "Trump hosts crypto gala as his meme coin falls below $1 - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YVmxyWXZjRzQybjNMSzJYdlBydllNeEVzektWX3FiUTdmaXFWc0QtRlJmVjNzaWV1cjAtc0JWSTl4NTdfb0F6NGdqbExLRVc3MXF1Ty0yVU1aUGI3RV9mQno5RUdVME5D0gFuQVVfeXFMT2xKV0tQMHpNUThZOGUyYVpieHhBQ2JNdnU3aVdSeGtxWkJhVlEtWTgxeHkySk1yUkVCZnBFVnBBU1dWMUtSOUJaQXFjb1RBbmEydDN6NWthd0QwYThvcmx4dXdvZjdjOG9MM0JEelE?oc=5",
+      "title": "Trump memecoin dinner seat plunged from $55,000 to $518 as outside investors lost more than $5 billion - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTzlCODBrQjhqWXFBR3Eta3pIQkVnYjVaT1c0WGswTXdHa2IybTRsU244dG92UWxPdmxmVzN4V3hmTmFkZm0yR09nU2t2dG80TFB4ajByUHEwRTlKVEVCREZYZHlDQS01X3RvNi1kaHRBVVN2blFHVTVfaTJiTFppUlBQMjZiYWR4ZjJV?oc=5",
       "source": "Google News - Pump.fun",
-      "published": "2026-11-23T08:00:00+00:00",
+      "published": "2026-11-24T08:00:00+00:00",
       "score": 7
     },
     {
       "title": "Trump Says U.S. Must Beat China In Crypto At Meme Coin Dinner As His Token Hovers Near Record Low - Forbes",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUmlkMTI2ckIxRFJKcTV4RzFrQUcyTkFoakJMVk9lNWNPbVdyeHBrV1MzaUUzR0lIVGhBOFo0RUVGVVVnOF81dU9VdFozTU1tbkI4WkkxdU5nenRiU01OLWR2SVQtckk2ZHVZRXl6VEFZMklYeDd1Z0xaMXhzVHh5WmlaeHlnRFV1QzVCanAwXzRPWXhPUGtRU3d1Tmhyc1VvQzlDWXhyYWZfWTU3M1ZuRTRJMHpGLUZJVEdQRE5QVktFaU13OE1v?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2026-11-23T08:00:00+00:00",
+      "score": 7
+    },
+    {
+      "title": "Trump hosts crypto gala as his meme coin falls below $1 - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YVmxyWXZjRzQybjNMSzJYdlBydllNeEVzektWX3FiUTdmaXFWc0QtRlJmVjNzaWV1cjAtc0JWSTl4NTdfb0F6NGdqbExLRVc3MXF1Ty0yVU1aUGI3RV9mQno5RUdVME5D0gFuQVVfeXFMT2xKV0tQMHpNUThZOGUyYVpieHhBQ2JNdnU3aVdSeGtxWkJhVlEtWTgxeHkySk1yUkVCZnBFVnBBU1dWMUtSOUJaQXFjb1RBbmEydDN6NWthd0QwYThvcmx4dXdvZjdjOG9MM0JEelE?oc=5",
       "source": "Google News - Pump.fun",
       "published": "2026-11-23T08:00:00+00:00",
       "score": 7
@@ -243,6 +229,20 @@
       "source": "Google News - Pump.fun",
       "published": "2026-11-20T08:00:00+00:00",
       "score": 8
+    },
+    {
+      "title": "Trump’s Memecoin Avoided Federal Investigation, Report Says - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRDV5NFVEbU50LXh1SGstd1RHZ00zeEJqdzBnVUxzaWRYVUhId1lBbnJSVlVBY1hqZEVkcnRKeGxMWE5MalhkRnBZVjJ2MlVRdlRsVWRTUkhKZVJfUDBOc0ZiY1J4SThSTmZCUXRUNUw5TlUxY1dZUTZhc2lkbWZpcWdBeXRKNW9pUUdLM0ZaR2U4aS02XzhrdHplblRSSy1WVnJHSDRKcm5adHQyMUw5LXFMTEVTV09xa3pyQVlaM1V2WjROUUwxekg0eUZPSUIyaDFIclllUlByX2c?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2026-11-20T08:00:00+00:00",
+      "score": 7
+    },
+    {
+      "title": "Trump to host memecoin dinner as Democrats take aim at ‘conflicts of interest’ - Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUEloZm1RbGNWU2RLRmVVblJhM1B3MXdENGkwWk9Wb3BuUlZwWjZVd3R5bUhHRFROam5FUDJqUVdXWTFoenV5bENPS3l1N1pnOGZQUFBCMlV4cE8tUHpLWXd5WUx1NnFybWVvWFRNd19KZ0g4N3lfYkIzcFZ0UlZKOFZGR2Y?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2026-11-19T08:00:00+00:00",
+      "score": 7
     },
     {
       "title": "Account claiming ties to Elon Musk's son launches Solana memecoin, hits $13M cap before crashing 86% - Crypto Briefing",
@@ -357,6 +357,13 @@
       "score": 4
     },
     {
+      "title": "PUMP vs FOMO: Can Signing $40M TRUMP Trader Kimchi Help Pump.fun Win the Launchpad War? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeTUwV21hVThEUWlJOERZb2dQdEoyNHN5NjhaRUgwa2N3SjlfWUUxWHc3Y29XNTgzdGhaQkJubUdCZXVva2tqc3Y4LTBwV2lzalBYRS1vakl1WHpyS1JzZVd6V2xMRGhhenhVZDE4cDhTVXZ0eGhzejZYQ3JTdFRNQWtUZnZtVnFtV0JkcTc5WC1HV1E?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2026-10-21T07:00:00+00:00",
+      "score": 12
+    },
+    {
       "title": "Flying Tesla Roadster (FTR) Coin: What Is It and What to Check Before Trading a Roadster Memecoin - WEEX",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRVVmdDd1emFjX1NSOWo0SzNncnBqN3Z0cTZZRzJEYnktVzQzclYtU0YyUHphdUhlNC1kTnlSNnRNY2ptQ3E2anJ5VjgyRGNsbmRRNktycDFyazNIcXE5U0xmUkxVX2ZkcXdiUTFOaHU0NlRnYUdIUmppLVpzTEd2RHh2ekxrRDNnZ0FZUmxqejc3Y29VV0FSZXhSOGs2dkw5aUd4cWxVODJhaGxzU1VXeFdIWE1nbXVNRFN4Z0dpSzl5cTVMZGVpRVZsZVVtNnVDemdwYzZYVHh1TV8zN2dxMFZlRjJFeU1ydEpR?oc=5",
       "source": "Google News - Celebrity memes",
@@ -373,6 +380,13 @@
     {
       "title": "Binance Alpha to remove several tokens - FX News Group",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSUJIT3hDU0dFOHJhcEgtc2RsRFlVMXNfNDZMazFnX21hSUVQZTh1YmxSRktXQkRNNWJiLUNINlIteUFtemZCZDdISHltcXYwdXZHVzEwaExPOU1qc2l4OTVFblVlRXRHekdfQ01qQXRldF9iTXVhR3dUWnN5TUFZR1NTTVZEay1XTzg4R0d4RTdhUjA?oc=5",
+      "source": "Google News - Binance",
+      "published": "2026-10-09T07:00:00+00:00",
+      "score": 5
+    },
+    {
+      "title": "Binance Alpha Will Remove SUP, CUDIS, PYTHIA, BLUM, KIN, DN, GAIA, STRIKE, CDL, KO, VRA, EPT, SLX (SLIMEX), CAI (2026-10-09) - Binance",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFZlWTBPUmVueU5Wd09oaUt1cHYzMTlJa3JTU1NNcDVuUWRpTmRVSGRkR2RhT0ZxWENUU3ZTY0Jna3hGRHVIMXdWQ1YxV1FNdlB2aVBjU01LU0FUb1EzV1JVdVZWaURRRTFIYi1mX3NYLWZVcDVwcUxBOENTNmkwczNPbFQxRnVQMUlZWGlEZjA?oc=5",
       "source": "Google News - Binance",
       "published": "2026-10-09T07:00:00+00:00",
       "score": 5

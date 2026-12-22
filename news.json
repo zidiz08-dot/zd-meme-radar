@@ -1,11 +1,32 @@
 {
-  "updatedAt": "2026-12-22T15:13:22.574337+00:00",
+  "updatedAt": "2026-12-22T20:57:43.897024+00:00",
   "sourceStatus": {
     "successful": 5,
     "failed": 1
   },
   "disclaimer": "Public RSS / Google News only, not direct X posts. Delays vary. Rankings are keyword-based, not AI.",
   "items": [
+    {
+      "title": "Pump.fun Burns 184 Billion PUMP Tokens, Yet Token Slides 5% as Buybacks Slow - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HQjhQTW92UEJZZWlmMnVyVTFNa0M5UjB1NUJ6bENZWVpvSkVaU09DdFNKWHNoX2pxbnpYSmVCUm8zakJNOWRyNUdoc2JQTlpKNzBQZWp2OUl4NEx0ODVZSldfWnFYeDlFcDRaYTV6N3pfR193QWc?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2026-12-22T15:55:00+00:00",
+      "score": 5
+    },
+    {
+      "title": "Pump.fun’s PUMP token fell about 5% despite rou... - Pluang",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdVAzXzZ4c2Q3dEdzZFBFU2I1NVN1Zjg4Z2JzUUhuZWs2aW1kbGIwZGlscFBhRXVCQVFMYldDVU5jdXRqdkdzTURhTG93dGlCRmR0TjRCQzAwYVRrVngyZGZzU0RvQ2tNd0YtZGNMbF9YZG9DWWVteGdabEdnTVEycnBOM0lVak1C?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2026-12-22T15:42:23+00:00",
+      "score": 5
+    },
+    {
+      "title": "In 2026, No New Memecoin Reached a $1 Billion Market Cap — DWF Labs - Incrypted",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdzgzcjRKTjdyd3Q3emRRNDZua1JyYk9NWHllSW42ZkxUS3dPN3pvMDZ2OHdWbkJ3R0ZzVVlrNFhvOWxTd0ZmMGJxOGcwc0haU1ZsMHdaRGJJX0hOYWhwOF8ybVF1bXFibWduYlZUdjBmYUdEdjNxakJyVTB3MjhrbXVqekZoT3VMcW9ZWTNyVHJ5RnM?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2026-12-22T12:21:49+00:00",
+      "score": 4
+    },
     {
       "title": "1 XRP to PILLY - Ripple to Pump.fun LLM Live Exchange Rate - Bleap",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EbF9HZm1qS25YRW5mRjd4Vzh1YWV0Y2k0M21PLV9hcFBnWHZLT21SVlZzVHM2eGQteFVlOGVDUFhuTDdWTmR2R2RHanlEangtMjl1T1k5WHJGeVgzMWp5Qm1HRThrdw?oc=5",
@@ -150,7 +171,7 @@
       "title": "Pump.fun Says Its 1% Same-Block Launch Fee Is Live - The Defiant",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd2FCLXo3enJsWk82SzV4aFZCdjZFcGU5dXJFdnJ5bWpwdVczT05ITnl5d1BMLTRZVkloVlNpYTdBcGF1NWR1MmJtcjdtaW5CSXBqRlJWUVVveE9yb2VESkR0WEJYeXhQSUlSZlVHV3lFWWpYSVZaYjU3TEFnaWQ1cjFKY2ZzMkpK?oc=5",
       "source": "Google News - Pump.fun",
-      "published": "2026-12-04T22:48:40+00:00",
+      "published": "2026-12-04T08:00:00+00:00",
       "score": 6
     },
     {
@@ -173,13 +194,6 @@
       "source": "Google News - Pump.fun",
       "published": "2026-12-01T08:00:00+00:00",
       "score": 6
-    },
-    {
-      "title": "Pump.fun (PUMP) Surges 3.2% on New Perps Features and Fee Model - CoinMarketCap",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBNnpaLW95eDRjWE4wSGk5bG5HaS1WLUFrekh2NDVURlNSeXdHdWJjWi1vWW1sZURkbGlDNEFtdm5KR3FUYUNxdWczNDZZY0cwOElTX1RPWmcyUGdNLWpKN2w1RjdIR1FjMGp3cm1TdC0?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-11-30T08:00:00+00:00",
-      "score": 5
     },
     {
       "title": "Trump-backed World Liberty blames Binance after crypto coin loses half its value - TradingView",
@@ -226,7 +240,7 @@
     {
       "title": "Trump’s Memecoin Gala Returns With Demand Down and Scrutiny Up - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMGM2ckhMOENSc1poZlBPM2p5OUZaN2RhSFplTG1FV2pteDUwdnBSNkVWLVpGcE1uY3Z0bWw3S0VRS3hvc2UwUWpiNkl3Vlk0N3I1NVpUMHJmNHdHaDlkbUplT3pVRGlxeVdRWm9vVjlxdnQ4X0djanpFMUdmeEtwSWhIWm12d0xaX0Nkb29QcEZCWmlMODlTNFRlblVub2pMaXc0Sk9XazBlS21jaUxmcDA3Zw?oc=5",
-      "source": "Google News - Pump.fun",
+      "source": "Google News - Celebrity memes",
       "published": "2026-11-22T08:00:00+00:00",
       "score": 7
     },
@@ -553,18 +567,11 @@
       "score": 5
     },
     {
-      "title": "Solana Meme Coin Jimothy Jumps 331% on Elon Musk Raccoon Post - BeInCrypto",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGQ1pjYlRVT2NGc05CZ0YzX0xSbW9hZXJGM1FRN1JtS29WVUJsZE5SVndGa0ZfOHEzOUNuQ2tQMmpJTkhQR3o3YjRKUTVVVHFSUjJtMkRIcURMcFVTN0tMenAtaU9UVUk2ZVNINg?oc=5",
+      "title": "Solana Meme Coin Jimothy Jumps 331% on Elon Musk Raccoon Post - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVXhWMGMwV1lEM0lVTzcyNEU0elFGTnoxVUt3NnlSQV96MENuWnhSaVd6dUJwNGM2dUM2OENPRGwzYnYtdHQ4UDhaNHpJNmowMzdtZEhrLUxieFFuN3JEQ1F2MnMyeEloRDRzTEtIZDlGdXpnN3hBVjhnTXgydHZaU01DWGNoVjF4Q3pEcTRSNWZPLW5wVmZuNVg2WQ?oc=5",
       "source": "Google News - Celebrity memes",
-      "published": "2026-08-08T07:00:00+00:00",
+      "published": "2026-08-07T07:00:00+00:00",
       "score": 9
-    },
-    {
-      "title": "Exclusive: Elizabeth Warren demands SEC investigate if Trump’s memecoin is an ‘illegal scam’ - CNN",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0xBU3ExSlJqWVF4LUtqR2JiT3JaTjc5MGdTNEtIZk5tUXc4ZmlHczBfd3M5UWdkREZPa1BTZllzWmtCdHVDUDVRZ2dNZDI0OXpJbVY4aDlpRWtEWmt6S2UzdERFaHFDWUxIM3kzSEFTQzBWNFhZcDhqZVVqdnQ1N2hVbWFtRTc2RktF?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-08-04T07:00:00+00:00",
-      "score": 7
     },
     {
       "title": "SpaceX and Starlink X Accounts Hijacked in Memecoin Scam; Hacker Walks Away With $135,000 - finance.biggo.com",
@@ -620,6 +627,13 @@
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ2h6RnZBSTRSTUpObUROQnkwc2N3RHVUb2hiU0F2X3dtUHFqLWlmTnk2SEt6X0xzRHpRb19JVkpZcURpRTNhcEFObGRpa1pBTXVvUm9LU213RWVpQ2hGSVhxeW9PTmpVbkp0dlN4X2tmT2Ffd09XNEJrUzYzTHcyR3hIeW9pTmkyaDZnWnRiRlpYeXdTTnVDZE5pSWt0MkR3NzJqMmFxcUpDeU81RWNEemhSUHg5SU1qOXhHQWR2Yi0xTGFtM2dCN05QLWViQQ?oc=5",
       "source": "Google News - Binance",
       "published": "2026-04-24T07:00:00+00:00",
+      "score": 5
+    },
+    {
+      "title": "Binance Alpha News: RaveDAO Tops the Week, Two Alpha Boxes Drop, and SOON Runs a $150K Race - CoinMarketCap",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbkhNMG9xTjN4Yktid3ItaFVhYVk3RktFcFJ4SEYtZGN5TW1OaVBZeTVoSW4tbU0xWlJIUGNxczFjRk1pRHFDSTY1d2wzMDI5Y0J6bVFzSlo2V0pKaEpMWnNyeHkwZEZYVUluNUp2UEZEUVNlX3RkOVFaanVybWRaVEFwVEV5dEZTdVVMRWxFU0dIMFFQOHlFNnNoTW5TSFNtcWFvc09vQnNhWHFleklXT09TenItRS1Kc2V4V01YWXB1dnpxS1lIeE9aWVVkM2Fr?oc=5",
+      "source": "Google News - Binance",
+      "published": "2026-04-17T07:00:00+00:00",
       "score": 5
     },
     {

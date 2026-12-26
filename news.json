@@ -1,11 +1,18 @@
 {
-  "updatedAt": "2026-12-25T21:26:22.688283+00:00",
+  "updatedAt": "2026-12-26T01:29:41.172722+00:00",
   "sourceStatus": {
     "successful": 5,
     "failed": 1
   },
   "disclaimer": "Public RSS / Google News only, not direct X posts. Delays vary. Rankings are keyword-based, not AI.",
   "items": [
+    {
+      "title": "TRUMP vs. PEPE: Which Meme Coin Faces the Bigger Obstacle From Its Token Supply? - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQXlnOGlsclBlemZ3Ry1KWk5mVWx3eXJKUUl0TDBnTkpxbFhPWE1LNnpCYmJISmJTY1BlN1ItV3F3dGpjQm12dWUwdnQ4TG9pckdqVVlGNGprZVpxZ3pGRmhiUGlPTVJNUWFkNHR6ZVlFeF93cEVOQXR6YV8tcmFFR0hFaFM1ZGtCdTBQa1Vvb0t1eWt1MUd1WV95dnZrRnMya3ZxUm5lSXdydTJCRV9xcVduVnlfZTROMUFMeXNyV3lsaFFEeFpEOEVkYmx5eFZrYkE?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2026-12-25T19:33:00+00:00",
+      "score": 7
+    },
     {
       "title": "The 10 Most-Hyped Crypto Projects of 2026",
       "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
@@ -131,20 +138,6 @@
       "source": "Google News - Binance",
       "published": "2026-12-18T10:27:49+00:00",
       "score": 7
-    },
-    {
-      "title": "Dogecoin Price Prediction: Memecoin Winter Could Intensify as DOGE Hits 5-Year Low - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMURLb0tzYUIyNkpRXzNqNlhjVHNWNmRzUUZIM280X1BkUmt0NmxScXR3Y0lPNlVHdEZDaG12eHEyakY3QjVRdHdMcHpZYkgzQkZuNDVSZ0swVG1BcFhzaEs4d29PYTVLenBvcHNldWhqemdqNHhweXphWDRJMFdYeEotZE5CQVM1cHRMc1UxR0dld05JVlI1TEJ1dXBhNGVvWWVaNFVMNFhLYW0tVHlBUzNpbDYtTFhNaG9wLXo2QmcyV0NkLXIxdUJZc2U?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-12-16T03:30:00+00:00",
-      "score": 5
-    },
-    {
-      "title": "Pump.fun Says Its 1% Same-Block Launch Fee Is Live - The Defiant",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd2FCLXo3enJsWk82SzV4aFZCdjZFcGU5dXJFdnJ5bWpwdVczT05ITnl5d1BMLTRZVkloVlNpYTdBcGF1NWR1MmJtcjdtaW5CSXBqRlJWUVVveE9yb2VESkR0WEJYeXhQSUlSZlVHV3lFWWpYSVZaYjU3TEFnaWQ1cjFKY2ZzMkpK?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-12-04T22:48:40+00:00",
-      "score": 6
     },
     {
       "title": "Video: We Bought Trump’s Memecoin. Here’s What Happened. - The New York Times",
@@ -301,6 +294,13 @@
       "score": 4
     },
     {
+      "title": "Binance hackers made memecoins to launder stolen crypto - The Straits Times",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeU1uVlFzV0dKTUxSMXUwM1ZrTkxHMk5fVTNCcGhwTnhjSndsU0ZRYU15VmR0MEI1aW0yS1p3Vjd6YTFpVmZ2ZHlobTd1eHhUNTJDdmVvSTZ1ZUxELXFaRFFfOVN5SU53Nk1jTmVjMkhIc2E1U3pFbnBBOVZJdFQ1MzBuTjhaalNCSFM1eW41Y01yRTZ2T2FNRQ?oc=5",
+      "source": "Google News - Celebrity memes",
+      "published": "2026-11-10T08:00:00+00:00",
+      "score": 4
+    },
+    {
       "title": "North Korea launders Binance funds with Elon Musk memecoin, report - Protos | Informed crypto news",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZW5BTVBCeFFpVU1RY0dYT0pPdVVyMHhnUjVPOFN6R1VxUlktNm1jMFpHUmRzZl9iUUU2ZzZpNDJoSXh3Y0xTY2h2UDhOTDFQS1Vxa0NMSmY1NHZ1YklFNzVfS1BnX0x0UG1GclYtekd3bjhEblI1UFV1aDUydFNlSTdrMzlwMWQ4LVEwTGN3?oc=5",
       "source": "Google News - Celebrity memes",
@@ -341,6 +341,13 @@
       "source": "Google News - Pump.fun",
       "published": "2026-10-26T07:00:00+00:00",
       "score": 11
+    },
+    {
+      "title": "Kimchi Puts Pump.fun Back in His Bio and His Token Jumps 150%: Is the Partnership Back On? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdFR6Ukx0clBMMGtjRm16TENuelRMVmRMSzhra2lMc0xSVmpQUXNTTXlpTWEyX193aU5SM21peElMcWJfTUMwU0stZi1TN0FGbUdtOWZwZ2FxbEdRQ2h6NHI1S2s5bGhkOXkxMEtVYnBNVF9JMEcybzduelRfanN2eVlDcW5yd3lGbGMtdlNEbnFBajVO?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2026-10-26T07:00:00+00:00",
+      "score": 8
     },
     {
       "title": "Memecoin Market Is Running Out of Buyers, Not Coins - Memeburn",
@@ -490,13 +497,6 @@
       "score": 8
     },
     {
-      "title": "Can Dogecoin Reach $1 by Year-End? Here's How the Meme Coin Traded During the Last Election Year. - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSTVvUHlKZWdFOXpaVDFxM1dJbnpXSkQ2WDZJenQycFZmLUFGMkk4cm1YeWR5UV9jcDR6aFpFelNBWUZpemF6eEpPRTE4enB0djN4Uzg2aHBnUjZCeWxqeFp2dThzNk1MOV9vSGJwMnNvdzJjNWhzaWU2VXhCeWVDakJZT0xvdVlYczlDVUxJWVAzNk9idGp5Rg?oc=5",
-      "source": "Google News - Celebrity memes",
-      "published": "2026-09-18T07:00:00+00:00",
-      "score": 5
-    },
-    {
       "title": "Hunter Biden Tags Elon Musk, Asks Billionaire to Boost His Hammered LAPTOP Memecoin Before ‘AI Ends Us All by 2030’ - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM2R3cUJZeEVxTWwyYTJ3VjVmYjRkMU5wLV96aFNwRHB1Z3F3LVlNOXAwZ2F5UmRpZGNUVkhma3VSVmJrQzZwcTd5Y21pUFlUaUdZVDJyWmpPUTh4VEFxZ3JnMUVSTjlVX1pIV1YtMVQ3VlNzMnR0X1NFaXZMUm9qOHpvbW41Ym9lbjlaRDd4X0NROF9HTVhj?oc=5",
       "source": "Google News - Celebrity memes",
@@ -560,25 +560,11 @@
       "score": 7
     },
     {
-      "title": "Binance Alpha adds PONS and FLORK as fees hit $5.95M - Crypto News",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXRWRXZWZ2ajZ5cExBcDJMNHZwbXZGWHdUVkxYMXN1eE0xOE4xNTVWTmVTMmtpM01GSEJyVUZtbm10dmdfbC1mNG9uTWY0OEEwLXY1MmdiVnFpYWlLSUxvMDR1cmFoV2dLUjFERGtOakUwRGppQTBKbHh3VGw?oc=5",
-      "source": "Google News - Binance",
-      "published": "2026-09-03T07:00:00+00:00",
-      "score": 5
-    },
-    {
       "title": "Binance Alpha Debut Lifts PONS to a Fresh All-Time High - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQalNRV3UyS2ZaaVVib05fT3VSMHVzYnFVVkxxRTFGRl9SSE5rdUs5X24yVjR5Qi1nVHpZQndHdlB6T0VYMmQyb1dveVBuRkRsY3N1T01DQ1lXcFBNb2ZDcUd6NDBRT0tqa2FTNExfck1XcmtXRGlmZUJXakJRcklpMXFvdERXekctV1Z0MUpkSVhSV0F6ZEMyVlRrZw?oc=5",
       "source": "Google News - Binance",
       "published": "2026-09-02T07:00:00+00:00",
       "score": 5
-    },
-    {
-      "title": "Solana Meme Coin Jimothy Jumps 331% on Elon Musk Raccoon Post - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVXhWMGMwV1lEM0lVTzcyNEU0elFGTnoxVUt3NnlSQV96MENuWnhSaVd6dUJwNGM2dUM2OENPRGwzYnYtdHQ4UDhaNHpJNmowMzdtZEhrLUxieFFuN3JEQ1F2MnMyeEloRDRzTEtIZDlGdXpnN3hBVjhnTXgydHZaU01DWGNoVjF4Q3pEcTRSNWZPLW5wVmZuNVg2WQ?oc=5",
-      "source": "Google News - Celebrity memes",
-      "published": "2026-08-07T07:00:00+00:00",
-      "score": 9
     },
     {
       "title": "Pump.fun Layoffs Spark Fury After Workers Miss Million-Dollar Token Payouts - Yahoo Finance",
@@ -621,13 +607,6 @@
       "source": "Google News - Celebrity memes",
       "published": "2026-07-01T07:00:00+00:00",
       "score": 10
-    },
-    {
-      "title": "3 memecoins being compared to buying Dogecoin just before the Elon Musk-fueled boom in 2021 - Crypto News",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2RmeHVjVnFPdnZ6cXhxa3l3XzJQbE1Sb2p3ajJDaVF3eXVGOHgxcUZBc0haVUxIcVZoRjFPR0NTeFdoREc5Ym1kTTVxSHlvYWx5MnZTZUhqY2h2VUx0TlBWaHpjd3owdURTdHNUMmlWaDA1LUJ5RlhjSHk1ZE9Bb1lvUG5qV19yeGFsb0NoaUp0X1BfVUFFeEhmazVOTkphQXhnNEFwTjMwczdHTExFZFRn?oc=5",
-      "source": "Google News - Celebrity memes",
-      "published": "2026-06-03T07:00:00+00:00",
-      "score": 8
     },
     {
       "title": "The Meme Coin With the Best Shot at Surviving Long Term - Yahoo Finance",
@@ -691,6 +670,13 @@
       "source": "Google News - Celebrity memes",
       "published": "2025-05-22T07:00:00+00:00",
       "score": 3
+    },
+    {
+      "title": "‘Musk It’ meme coin from Elon Musk’s father brings scrutiny - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqQ01SOWZ5ZklMRnp0bkF2WXlpaHJkaWRyamh3RzBQWXc4cnJ2clFnVDZBR1VyMU5LaHllS2RBNHZfeHBxYUJlVEV4TVNDeEM3Yk83YUk1WGx1S2l2aElfQ2ZlTFRZUGV5cE9FTHU1aTJIbVlpZGRka213?oc=5",
+      "source": "Google News - Celebrity memes",
+      "published": "2025-02-03T08:00:00+00:00",
+      "score": 7
     }
   ]
 }

@@ -1,11 +1,25 @@
 {
-  "updatedAt": "2027-01-02T05:37:12.106737+00:00",
+  "updatedAt": "2027-01-02T13:04:05.894415+00:00",
   "sourceStatus": {
     "successful": 5,
     "failed": 1
   },
   "disclaimer": "Public RSS / Google News only, not direct X posts. Delays vary. Rankings are keyword-based, not AI.",
   "items": [
+    {
+      "title": "1 PUMP to SPL - Pump.fun to USD1 Live Exchange Rate - Bleap",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zTWIzbWxDTEU5VjVnUjU4TWJiUk5DWGhIQUVUU3U0UlhUa0dNVHpoX1JMZnBra3VGRFc2US1XVzN4U214UWxKSFQ0cHVkZkNVYmxYMWhnTkdxeThuam41Ynpn?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2027-01-02T06:26:46+00:00",
+      "score": 5
+    },
+    {
+      "title": "Memecoin Price Today, Historical Data & Market Cap - Bleap",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wRkVaNHZWc2lqUThMakZGdEFJQ1F0c0M1SUNtQ3ItX0xfeF9tRGhYWGgtNGhyQlY5bmRPQjk1aGpjQ29fa3RVME1ZTXFYempfR0ZHRlBCUXFlMDdURkE?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2027-01-01T16:24:00+00:00",
+      "score": 4
+    },
     {
       "title": "Can PEPE Reach $0.00001 if Wall Street Gets Its First Meme Coin ETF? - Coinpaper",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbEg4SjNmbTllMWR2X01GdjdpTE9pQnU1d05XLXVkaElEUG1mM2R0TS01X055RnAtRXh1SGRSWGgxelA3VGxBbm5ETlBMTVdkUDE1R05vZDFnTUFKZ3ZQLThZSUUxbG1GdDA3MUJpaVpFRjBObU1LMTBPanBxWXFhYVE1eDBqTklTYVJVdWFlMjZzWEF1dVJMeVN3?oc=5",
@@ -33,13 +47,6 @@
       "source": "Google News - Pump.fun",
       "published": "2026-12-31T08:53:50+00:00",
       "score": 3
-    },
-    {
-      "title": "Upbit announces USDGO, POPCAT and TURBO listings as memecoin prices surge - Crypto News",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CQ1Rxd0h6dW1YSVh1ZEFBSXJNWU01cG85M0dYV2g3VlR1eE9CNVgwaVVyamVOY1BlNWJ3TThBYklnbDFPeXV5ME51enYtVEphVDRaVkFZUFlBblJfeTdlY0hxODU0UGpCcGh1R2NtbHdWM04xcUE4?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-12-31T06:58:00+00:00",
-      "score": 7
     },
     {
       "title": "Meme Coins in 2026: Millions of New Tokens, Billions in Losses and No Breakout Stars - Bitcoin News",
@@ -203,6 +210,13 @@
       "score": 3
     },
     {
+      "title": "Trump hosts another dinner for memecoin holders as Democrats prepare to probe corruption - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNREIwRXoyM3c4RDlocmRHaTAzYVUtVFVRQW9ES1BLbkktb2MzajRxZVMxVzNTTUFMek9XSGRsak81YmRsTmk3OE5VWmdxc1NMcWVmdXJSMWNKT1ZVSVJvZTVaeEU2MW82R0JnSk1GMFJDSnVha1JHNFhVZlVpZnc1dG9weF8zaE1YN2VENnRHU3lpMEY4cTRzNUxYcF9fcXVjUkE?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2026-11-24T08:00:00+00:00",
+      "score": 7
+    },
+    {
       "title": "Trump headlines ‘exclusive’ dinner to promote his meme coin - CTV News",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeVRQOG9ObGdVR1BuYXcxVEFHbjhmRG5kS0lGdkg4eXZ3enJxWDNsM3pIenNIbjlyZjZKQ04zSlp1Nl9IaEVjZV9kQ25ibUZQNUMyMVJuZHo1LWtMeHlfOUVlUVBqTXlDUk1UZFZkY3dfU3B3dUNKejZxeHlNY091TThnSzBLT1F4M1NXN3NOQ0ZSSWxqOEVmT1Budw?oc=5",
       "source": "Google News - Celebrity memes",
@@ -227,13 +241,6 @@
       "title": "Trump’s Memecoin Gala Returns With Demand Down and Scrutiny Up - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMGM2ckhMOENSc1poZlBPM2p5OUZaN2RhSFplTG1FV2pteDUwdnBSNkVWLVpGcE1uY3Z0bWw3S0VRS3hvc2UwUWpiNkl3Vlk0N3I1NVpUMHJmNHdHaDlkbUplT3pVRGlxeVdRWm9vVjlxdnQ4X0djanpFMUdmeEtwSWhIWm12d0xaX0Nkb29QcEZCWmlMODlTNFRlblVub2pMaXc0Sk9XazBlS21jaUxmcDA3Zw?oc=5",
       "source": "Google News - Pump.fun",
-      "published": "2026-11-22T08:00:00+00:00",
-      "score": 7
-    },
-    {
-      "title": "Trump Family Made $635 Million Off Meme Coin Now Under $1 While Foreign-Linked Wallets Buy Dinner Access - inkl",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSG4wQ2tEQXVrSkY3SkdiTUkweXRsTXdmd05RTldkaW50cldWdnc3eHJBcTZmUFc4Z1B4SFVWRThhcTBWOVFUN3RmTWhVdWNMNVBKLTlCd0pNbXZQdG04dF9Gb0pTZHhsdm5wakhlYnFTRGg3UFl6bGxxbVVjdm8tblI4XzAteVZFdi1ZTTFBV1dEVlpWUGdZZF92OVdLeVkxSEp5eU5oaDZPTWp4TXFCNTR4MEVnTTRCcklTM2FfRk5XbV9jWkpn?oc=5",
-      "source": "Google News - Celebrity memes",
       "published": "2026-11-22T08:00:00+00:00",
       "score": 7
     },
@@ -271,13 +278,6 @@
       "source": "Google News - Celebrity memes",
       "published": "2026-11-10T08:00:00+00:00",
       "score": 8
-    },
-    {
-      "title": "Trump memecoin's market value collapses from $72 billion to $340 million after US midterms - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOXy1WSUVaemEwMElodkExZGU0ZEZDMll4MUd4ajBJbDNIS1gtY24wbVlkZGt6VVd4YURlQjhoOHhBTjJfQlN5VzlXTE1lUkpKd3NOYUJRQXM0MXdoVTFVSGlSZUtuU0lqSk9jckU3SXdMOHlfODRHNmNQMmdVWjMtUjJMYnQ1QmNvcEZqQ1hOSVF0NDhuRXdxaGQ4SGhCQ0ZRMG1VMm9n?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-11-10T08:00:00+00:00",
-      "score": 7
     },
     {
       "title": "Binance hackers turn to Elon Musk memecoins to hide $6.3 billion - Yahoo Finance",
@@ -341,13 +341,6 @@
       "source": "Google News - Celebrity memes",
       "published": "2026-11-06T08:00:00+00:00",
       "score": 4
-    },
-    {
-      "title": "Trump crypto memecoin slumps to record low after historic midterm loss - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTFpxTW11S3RQQ0h2Z2ozTzlzeG1Bc0JKOE1rUVhTUWQzd2NTa3hxNFp0YkdaNHNDM3lyeWVXdC15MVFaMHF4Z2htVEJRQ0RMSkNNTlJlcVk5Y3c2blVRa3NJejlSckpSb3BGbElhU29DYWI3SzhJMXBLRUNyNUROY1FOdjhzVmRnQVdyRVZnM1NpX1ljS3JHNGZmYndmLUd1bWc?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-11-05T08:00:00+00:00",
-      "score": 7
     },
     {
       "title": "Pump.fun (PUMP) Fell 25% in Two Weeks, Nearly 3 Times Solana’s Drop. Is Solana’s Memecoin Machine Slowing Down? - Yahoo Finance",
@@ -427,7 +420,7 @@
       "score": 4
     },
     {
-      "title": "Robinhood Stock Tokens Fueled a $440 Million Memecoin Frenzy - Bloomberg",
+      "title": "Robinhood Stock Tokens Fueled a $440 Million Memecoin Frenzy - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc01IRENpRWxzVFdRSGx4ZkI0ckxIdzhxTkxacWh0LVNPbHBmYWNNZ1ktVExoaS11cVp4cDJ6dzF2anJGblBKa2RGb0liVEJibmdKT1RuQTltTmZ1R1pBR0FQWDZoR0NuQWJiSWNpWndkRVRGcWNxU19CSWtUUEl4MTJTNU1wUkNiLU5uWWJ2bl9MbXNqbGwwWTNaVGE4aEZRQnFBcktyLTBEenVMQ1Z3?oc=5",
       "source": "Google News - Pump.fun",
       "published": "2026-10-02T07:00:00+00:00",
@@ -511,13 +504,6 @@
       "score": 3
     },
     {
-      "title": "Hunter Biden’s Memecoin Crashes Minutes After Launch - Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORC1aNXdHZFlrc20tTUV4ZzVoem1zOWFvODFRQmtvSEQydkFFZUNDcTlfdWhuWmxkazVzNjIzLUM2X1hGYnNWUG5Xd051aDM0N3lZdjZaQVlmQzNNSTItdmlVeGZWSXBlUjNvaWVxWVNYU1BtbkVib2U5aWZTWElROENIc3VfeWVjY3FXcjRGUQ?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-09-09T07:00:00+00:00",
-      "score": 5
-    },
-    {
       "title": "Hunter Biden Launching $LAPTOP Memecoin Amid Praise For Crypto - Forbes",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLTE1Vk9HLTlrLS10MV9DRzREN2oya1RCU0YwNWZGYUNCWFpQR3hnNjVPd2FVcHRicU42OUwyYllDbERJTHVJeXpRQ292cVlmdFo0LTFWUmRFQnJCa3U5Wmd1VUU1NXBGMlBYenNFSE80Tmg4U29SQ0RJazdVWmc5cmJUMjZ6MWNUbDl2V1EwSXBLZTNNRzh0Sk84V2V3aXpKdGt4MnRLX1BDZGQtdTNYVzk5R3dPZw?oc=5",
       "source": "Google News - Pump.fun",
@@ -574,6 +560,20 @@
       "score": 6
     },
     {
+      "title": "Pump.fun Layoffs Spark Fury After Workers Miss Million-Dollar Token Payouts - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeUk4c09YM2RoT1E0SHc4MG9FV2h5Y05tLU1pRVdhSDdoLWZzNHZtVmZWWWJsTFlmSkNtajF3UERpZkE4SHpITHF1T2FXa181WnhMeS1jYXFHaXlHWlBSQkp6MzR5RVJTWUZkRkFMbVdHbjVfLXJDN2l5OWRVeFhkSThjUXZuaWZkQlg2c1pTbjZDcFJObFdF?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2026-07-31T07:00:00+00:00",
+      "score": 5
+    },
+    {
+      "title": "Hackers Breach Elon Musk’s Company Accounts to Promote SCATMAN Meme Coin - Bitcoin Foundation",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYklmZURReDhmOGhlb2p5N2FlVDNNTGhRX00yYkQzU09aZHo1Y3phbXkzc1NZTno1NmE2MUdiRG84TlAyYkNOMmowYjJzUTZkM0E3bVFISlFwN0hfcUFMUlk0Um9oemt6emtFN1BGYzFidHJtTGdwVjBRVFd5WlEyYlFR?oc=5",
+      "source": "Google News - Celebrity memes",
+      "published": "2026-07-13T07:00:00+00:00",
+      "score": 8
+    },
+    {
       "title": "SpaceX and Starlink X Accounts Hijacked in Memecoin Scam; Hacker Walks Away With $135,000 - finance.biggo.com",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ta2NtaHgwTVRSVVFPdGFudkxyVURNbkV1emk2UnhZVTJGb09FdmJXenJ3Z25ocG81T3BtWlRyLWxYZEgzSFk4dy1mOVRGZ1lUemFqWHpMdzRzV2pmQTRReVRNTk1QSUs0S0xjNkVlcWFIRk12ZUE?oc=5",
       "source": "Google News - Celebrity memes",
@@ -595,15 +595,22 @@
       "score": 5
     },
     {
-      "title": "Nearly a Million Investors Lost a Total of $3.8 Billion on Trump Crypto Coin - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdHhsX0xRVUN5QW1UaVVUWTUwVFltek91TmZrY2x3MUFhSVg3V2VrQjc5LXIyU1BycUx2bXRtT0VtSVdVUFpibkx2VmpwRG9GZ0NFdXcySmJUUDlzUjhJcVp4S1owTGQyRzBzY2Y1bnAyTWcxRmFyTW9EMElTMmNMSUdYRWFIZkNJYjVLVA?oc=5",
+      "title": "Elon Musk’s Ill-Fated DOGE Endeavor Officially Over - NewsOne",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tQk9GWnc0V28ySXd2MmtUb0R4UDdhc3R5Y1VpLVh5aW4zM0pTY3JsbEl6clZ3OFNzOU1ZRUd0Q2tMeDhjYk9yaXFmR3VkYTF2ZFN6UHNMQWx2VV9vWXlVVENpOVlfWlhtMUs4b2ZMNzIzcDBWS0Zr?oc=5",
+      "source": "Google News - Celebrity memes",
+      "published": "2026-07-07T07:00:00+00:00",
+      "score": 4
+    },
+    {
+      "title": "How Trump made more than $1B on crypto when most of his coin's investors lost money - ABC7 New York",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmNRamtUY2NCSExkU0NTTU0ybHlURUlZb051OUFGRXp1dmEwWnl5ZU80UEhSQTBmODJKOGE3NXhya196aHl3TF90aGY1Wk1XYjgyY0F3LWJ0ZjlPbHdneG52cnNZMDZpMUhQYmd6bWxUU1RJNVNrcDhOcWVQcFBfTnlQX0luYTR0Z2J4SmZTTTFEZFFrenhIeFVfZGpFT0QzUXhkbm0zdlN4RVVO?oc=5",
       "source": "Google News - Pump.fun",
       "published": "2026-07-06T07:00:00+00:00",
       "score": 3
     },
     {
-      "title": "How Trump made more than $1B on crypto when most of his coin's investors lost money - ABC7 New York",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmNRamtUY2NCSExkU0NTTU0ybHlURUlZb051OUFGRXp1dmEwWnl5ZU80UEhSQTBmODJKOGE3NXhya196aHl3TF90aGY1Wk1XYjgyY0F3LWJ0ZjlPbHdneG52cnNZMDZpMUhQYmd6bWxUU1RJNVNrcDhOcWVQcFBfTnlQX0luYTR0Z2J4SmZTTTFEZFFrenhIeFVfZGpFT0QzUXhkbm0zdlN4RVVO?oc=5",
+      "title": "Nearly a Million Investors Lost a Total of $3.8 Billion on Trump Crypto Coin - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdHhsX0xRVUN5QW1UaVVUWTUwVFltek91TmZrY2x3MUFhSVg3V2VrQjc5LXIyU1BycUx2bXRtT0VtSVdVUFpibkx2VmpwRG9GZ0NFdXcySmJUUDlzUjhJcVp4S1owTGQyRzBzY2Y1bnAyTWcxRmFyTW9EMElTMmNMSUdYRWFIZkNJYjVLVA?oc=5",
       "source": "Google News - Pump.fun",
       "published": "2026-07-06T07:00:00+00:00",
       "score": 3

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T13:04:05.894415+00:00",
+  "updatedAt": "2027-01-02T19:01:08.112956+00:00",
   "sourceStatus": {
     "successful": 5,
     "failed": 1
@@ -12,13 +12,6 @@
       "source": "Google News - Pump.fun",
       "published": "2027-01-02T06:26:46+00:00",
       "score": 5
-    },
-    {
-      "title": "Memecoin Price Today, Historical Data & Market Cap - Bleap",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wRkVaNHZWc2lqUThMakZGdEFJQ1F0c0M1SUNtQ3ItX0xfeF9tRGhYWGgtNGhyQlY5bmRPQjk1aGpjQ29fa3RVME1ZTXFYempfR0ZHRlBCUXFlMDdURkE?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2027-01-01T16:24:00+00:00",
-      "score": 4
     },
     {
       "title": "Can PEPE Reach $0.00001 if Wall Street Gets Its First Meme Coin ETF? - Coinpaper",
@@ -47,6 +40,13 @@
       "source": "Google News - Pump.fun",
       "published": "2026-12-31T08:53:50+00:00",
       "score": 3
+    },
+    {
+      "title": "Upbit announces USDGO, POPCAT and TURBO listings as memecoin prices surge - Crypto News",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CQ1Rxd0h6dW1YSVh1ZEFBSXJNWU01cG85M0dYV2g3VlR1eE9CNVgwaVVyamVOY1BlNWJ3TThBYklnbDFPeXV5ME51enYtVEphVDRaVkFZUFlBblJfeTdlY0hxODU0UGpCcGh1R2NtbHdWM04xcUE4?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2026-12-31T06:58:00+00:00",
+      "score": 7
     },
     {
       "title": "Meme Coins in 2026: Millions of New Tokens, Billions in Losses and No Breakout Stars - Bitcoin News",
@@ -119,25 +119,11 @@
       "score": 5
     },
     {
-      "title": "Pump.fun (PUMP) Price Prediction: Today, This Week, 2027 to 2040 - CoinDCX",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1SUZhQmV4RDhQckpjcEhaakJ5YkxxUWdidl9ndTJseTM1RFFDcUUxY2phOUlfLVNDeXh1a3hiTHNXYS1xX3FFVnB2UW9qdm94cmoycEFaU28xQmw3TUMtd3k3dFV0YWctOEhtd1BEcVBCNGM5ekZ3?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-12-28T13:03:44+00:00",
-      "score": 5
-    },
-    {
       "title": "Pump.fun overtakes Axiom as top Solana trading terminal by weekly volume - Crypto Briefing",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxSlRQT3ltdEYxZXVyWVBrVkk3eE9HU3ZDT2NnRjBrSmxvcjVaZjMxUmhvVVE4dmxWMTNGVnRFdWZVZGN2bGxrOHFRWUlUZl9kYURaZWF5dWRZZGJPZnVCT2RTU2dXbG9tbDVIVERHMEVkenAtLXVWRkVESQ?oc=5",
       "source": "Google News - Pump.fun",
       "published": "2026-12-28T12:48:43+00:00",
       "score": 7
-    },
-    {
-      "title": "Data: Binance Alpha 2.0 reached a daily trading volume of $206 million yesterday, setting a new all-time high - 深潮TechFlow",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYbEJLUF9mU2RxckMxQzJPX05TOXBGaTBFaklmUlJsWnJtMVYwRVd5RENOem83VzY3VnRyZG5mV285TGxFN1NTdWJfNDZNb1FDZHRLalJLZ2JoR295alNRTw?oc=5",
-      "source": "Google News - Binance",
-      "published": "2026-12-28T07:56:42+00:00",
-      "score": 5
     },
     {
       "title": "Can Dogecoin Reach 50 Cents Without Another Meme Coin Mania? - 24/7 Wall St.",
@@ -504,6 +490,13 @@
       "score": 3
     },
     {
+      "title": "Hunter Biden’s Memecoin Crashes Minutes After Launch - Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORC1aNXdHZFlrc20tTUV4ZzVoem1zOWFvODFRQmtvSEQydkFFZUNDcTlfdWhuWmxkazVzNjIzLUM2X1hGYnNWUG5Xd051aDM0N3lZdjZaQVlmQzNNSTItdmlVeGZWSXBlUjNvaWVxWVNYU1BtbkVib2U5aWZTWElROENIc3VfeWVjY3FXcjRGUQ?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "2026-09-09T07:00:00+00:00",
+      "score": 5
+    },
+    {
       "title": "Hunter Biden Launching $LAPTOP Memecoin Amid Praise For Crypto - Forbes",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLTE1Vk9HLTlrLS10MV9DRzREN2oya1RCU0YwNWZGYUNCWFpQR3hnNjVPd2FVcHRicU42OUwyYllDbERJTHVJeXpRQ292cVlmdFo0LTFWUmRFQnJCa3U5Wmd1VUU1NXBGMlBYenNFSE80Tmg4U29SQ0RJazdVWmc5cmJUMjZ6MWNUbDl2V1EwSXBLZTNNRzh0Sk84V2V3aXpKdGt4MnRLX1BDZGQtdTNYVzk5R3dPZw?oc=5",
       "source": "Google News - Pump.fun",
@@ -609,13 +602,6 @@
       "score": 3
     },
     {
-      "title": "Nearly a Million Investors Lost a Total of $3.8 Billion on Trump Crypto Coin - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdHhsX0xRVUN5QW1UaVVUWTUwVFltek91TmZrY2x3MUFhSVg3V2VrQjc5LXIyU1BycUx2bXRtT0VtSVdVUFpibkx2VmpwRG9GZ0NFdXcySmJUUDlzUjhJcVp4S1owTGQyRzBzY2Y1bnAyTWcxRmFyTW9EMElTMmNMSUdYRWFIZkNJYjVLVA?oc=5",
-      "source": "Google News - Pump.fun",
-      "published": "2026-07-06T07:00:00+00:00",
-      "score": 3
-    },
-    {
       "title": "A Solana memecoin called 'Elon Musk's DOGE' soared 10,000%. It isn't Dogecoin, and it isn't Musk's - TheStreet",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYWxMVDUwN2o5LWZ5M2NkeFNmT2h3eS1xWDRwcTNHQmlEWFl5Y2VWVlJXalVLLVV4U2tfWHlhbmJOZVh0NERkczNrVDYxWjJndmQ4blgzZEpoTEZOSUs5Sy1SdkRCRjB6Zlp6VDZ0MnlxcWx5YUY0UFZVb0UzVTNTMVZkTW85eGtIdm1TR3FMRGFrcFIxODJXTg?oc=5",
       "source": "Google News - Celebrity memes",
@@ -691,6 +677,13 @@
       "source": "Google News - Celebrity memes",
       "published": "2025-01-31T08:00:00+00:00",
       "score": 8
+    },
+    {
+      "title": "Pump.fun (PUMP) Price Prediction: Today, This Week, 2027 to 2040 - CoinDCX",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1SUZhQmV4RDhQckpjcEhaakJ5YkxxUWdidl9ndTJseTM1RFFDcUUxY2phOUlfLVNDeXh1a3hiTHNXYS1xX3FFVnB2UW9qdm94cmoycEFaU28xQmw3TUMtd3k3dFV0YWctOEhtd1BEcVBCNGM5ekZ3?oc=5",
+      "source": "Google News - Pump.fun",
+      "published": "1970-01-01T00:00:00+00:00",
+      "score": 5
     }
   ]
 }
